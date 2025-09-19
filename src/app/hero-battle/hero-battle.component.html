@@ -1,0 +1,19 @@
+<div style="text-align:center">
+  <div *ngIf="hero">
+    <h2>{{ hero.name | uppercase }}</h2>
+    <div><span>id: </span>{{ hero.id }}</div>
+    <div>
+      <div><span>Name: </span>{{ hero.name }}</div>
+      <div><span>Power: </span>{{ hero.power }}</div>
+      <div><span>Puissance: </span>{{ hero.pui }}</div>
+    </div>
+
+    <img src="{{ hero.url }} "alt="Your hero" />
+    <h1>VS</h1>
+    <img src="/assets/Monstre.jpg" alt="the monster" />
+    <div><span>Monstre: Bob </span></div>
+    <div><span>Power: Good leg kick </span></div>
+    <div><span>Puissance: 50 </span></div>
+    <button (click)="figth()">fight</button>
+  </div>
+</div>
